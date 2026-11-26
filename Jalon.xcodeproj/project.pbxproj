@@ -1,0 +1,892 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0865577ED556AA63A9E7930C /* ReminderSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29823C23505EB06F7AB2BF6C /* ReminderSettings.swift */; };
+		0D19FBE114F5CC2D3F3913F0 /* JournalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47908C19EC2F3E696912088C /* JournalStore.swift */; };
+		12A7B5668B0C4317C50CE0DD /* JalonApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDB37EAC454F8A32150CA8A6 /* JalonApp.swift */; };
+		1488BCF36DE0F3A99B6F7068 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = BC359A27CB2FC3E738862B9F /* catalog.json */; };
+		16BBB3BE9213702B11A4FD90 /* Editors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C8830A12D1BA4B282795D26 /* Editors.swift */; };
+		1D94170697122F7C6CAB0E2B /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED39ED60AD8F178CD1371A47 /* Design.swift */; };
+		204FB9391C30902C6F2282C5 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58C4B10E1FE15A5981B505E /* WidgetSnapshot.swift */; };
+		22773A58F052206BF50D1FE1 /* Milestones.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DBBCC0C0C817937F73714B6 /* Milestones.swift */; };
+		24257C09EE721DE9029FA0EB /* TrackerHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E0227367000E2C23A70B5F /* TrackerHistory.swift */; };
+		2ABEC7171A1502E218431710 /* TrackerInsightsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78AAA36F0C996327D5577930 /* TrackerInsightsTests.swift */; };
+		2B99116B19CCFE65515D2E00 /* CatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76F76A0D9806306F5B2A9D80 /* CatalogTests.swift */; };
+		2B9AE26D31AA89A8DF2AE541 /* TrackerInsights.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63B400411E3DBEF98036ED3F /* TrackerInsights.swift */; };
+		30357AC58949D0F80309C7DB /* CalendarOverview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 269276F7FD28C26CC9931B35 /* CalendarOverview.swift */; };
+		336A884DC419C16CADD96F22 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A63F4780AFCF5EB14B51F9D1 /* InfoPlist.xcstrings */; };
+		38C05DE7F41D9FBC1C40894C /* ReminderSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29823C23505EB06F7AB2BF6C /* ReminderSettings.swift */; };
+		3AFEB8D1EF1E74FFC7A8D8DC /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBE58840CD376AD079AE669B /* Settings.swift */; };
+		3E8EB2152CB491D43B02D5EF /* Milestones.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DBBCC0C0C817937F73714B6 /* Milestones.swift */; };
+		423A7F8DED7150BE442A2080 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58C4B10E1FE15A5981B505E /* WidgetSnapshot.swift */; };
+		44C94935249598D4FF3123F3 /* LocalRemindersTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAB133C9BC3BE98F38A161D5 /* LocalRemindersTests.swift */; };
+		58B23055DB99D00EE63B1A56 /* AppIconSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C016BE7C5E246E0BC732085D /* AppIconSettings.swift */; };
+		59FE4820EBBA2AEEF4B60BAC /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58C4B10E1FE15A5981B505E /* WidgetSnapshot.swift */; };
+		5FE1880F13B4C17100478EE2 /* catalog.json in Resources */ = {isa = PBXBuildFile; fileRef = BC359A27CB2FC3E738862B9F /* catalog.json */; };
+		66397356B6617E09B1E582A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 48B891F57C8A8C0E472DA1AD /* Assets.xcassets */; };
+		6A9EA214C6778815796552EE /* JournalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47908C19EC2F3E696912088C /* JournalStore.swift */; };
+		6D77330939A7E06F3586B484 /* JalonApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDB37EAC454F8A32150CA8A6 /* JalonApp.swift */; };
+		7B00C8E52131867C1262C4AC /* LocalReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 350603A078C51E577E52FE34 /* LocalReminders.swift */; };
+		7CBFB652FB8B1721C2AA7276 /* TrackerDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B80BA013C8B023F76C9965E /* TrackerDetail.swift */; };
+		8408C98ABA585B9F153B7624 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE7A969D2A8CED50C81A7371 /* Dashboard.swift */; };
+		86C77F0F06302A65E5AC6771 /* TrackerInsights.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63B400411E3DBEF98036ED3F /* TrackerInsights.swift */; };
+		8C45B35B9F48A36CDFA013C4 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A63F4780AFCF5EB14B51F9D1 /* InfoPlist.xcstrings */; };
+		941A9D363388C28927F98426 /* Tracking.swift in Sources */ = {isa = PBXBuildFile; fileRef = E979427A4D6B49759C7115D1 /* Tracking.swift */; };
+		954478D371B69DD62785BC31 /* JalonWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C835F5277EE2C09698227E96 /* JalonWidget.swift */; };
+		A70E6B938FE983E1063509CA /* Tracking.swift in Sources */ = {isa = PBXBuildFile; fileRef = E979427A4D6B49759C7115D1 /* Tracking.swift */; };
+		B060D46307A8999DCB89B2F9 /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED39ED60AD8F178CD1371A47 /* Design.swift */; };
+		B78C1A50059BAE0CDE2F7453 /* CalendarOverview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 269276F7FD28C26CC9931B35 /* CalendarOverview.swift */; };
+		B91C58EBF347CAEC2BE5F66E /* TrackerHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27E0227367000E2C23A70B5F /* TrackerHistory.swift */; };
+		BA6D18CBF7FEA691702532A1 /* Settings.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBE58840CD376AD079AE669B /* Settings.swift */; };
+		BE595FBE0439005C62E2864B /* Editors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C8830A12D1BA4B282795D26 /* Editors.swift */; };
+		C7EC5E36E836C98BDC6C9CFD /* TrackingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9DEF9204B5AD953B42F8C07 /* TrackingTests.swift */; };
+		C943C578AD40FD3FACC840A8 /* JalonWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B7D1C7B4CFEF9B2D4515403F /* JalonWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CADBD9C18E5A92B33FB3C657 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 520553ABA4481254D542F167 /* Localizable.xcstrings */; };
+		CF157878FEC2C8292072DF32 /* TrackerStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3703C07994F7E4B2186AAA23 /* TrackerStats.swift */; };
+		D234CC939633A23C4AB56AC4 /* AppIconSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = C016BE7C5E246E0BC732085D /* AppIconSettings.swift */; };
+		D4FFA4591170D8D270E69EE0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 48B891F57C8A8C0E472DA1AD /* Assets.xcassets */; };
+		D4FFD745A8C25911AA3F147A /* TrackerDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B80BA013C8B023F76C9965E /* TrackerDetail.swift */; };
+		E1EB732C88120093643A8071 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE7A969D2A8CED50C81A7371 /* Dashboard.swift */; };
+		E9558148B9AFFA79E7997489 /* JournalFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 414E4B0DB2A3F1D655BE22EF /* JournalFlowTests.swift */; };
+		ED07A671253E157E0451637C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 520553ABA4481254D542F167 /* Localizable.xcstrings */; };
+		EDD1777A34F14204A9E7CBB9 /* LocalReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 350603A078C51E577E52FE34 /* LocalReminders.swift */; };
+		F07425A508E2249D79118E4D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 520553ABA4481254D542F167 /* Localizable.xcstrings */; };
+		FA0F64ED0CABF080AEACFE48 /* TrackerStats.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3703C07994F7E4B2186AAA23 /* TrackerStats.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		19C759DE4E0D5DD03FB81161 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CD68FD084426DE0B083CF02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 254CDD28DCE1D7BDE98DE054;
+			remoteInfo = Jalon;
+		};
+		246921A286A45AF3404DB5D9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CD68FD084426DE0B083CF02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 254CDD28DCE1D7BDE98DE054;
+			remoteInfo = Jalon;
+		};
+		A56F05BDDB46B0F01520A98B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8CD68FD084426DE0B083CF02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 32914B8FB09F631C2DB9D0E4;
+			remoteInfo = JalonWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		8C69693B101112C8E31A11D5 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				C943C578AD40FD3FACC840A8 /* JalonWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		269276F7FD28C26CC9931B35 /* CalendarOverview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarOverview.swift; sourceTree = "<group>"; };
+		2763D885427F6F41EE186669 /* Jalon.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Jalon.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		27E0227367000E2C23A70B5F /* TrackerHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerHistory.swift; sourceTree = "<group>"; };
+		29823C23505EB06F7AB2BF6C /* ReminderSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderSettings.swift; sourceTree = "<group>"; };
+		350603A078C51E577E52FE34 /* LocalReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalReminders.swift; sourceTree = "<group>"; };
+		3703C07994F7E4B2186AAA23 /* TrackerStats.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerStats.swift; sourceTree = "<group>"; };
+		414E4B0DB2A3F1D655BE22EF /* JournalFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalFlowTests.swift; sourceTree = "<group>"; };
+		47908C19EC2F3E696912088C /* JournalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalStore.swift; sourceTree = "<group>"; };
+		48B891F57C8A8C0E472DA1AD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4DBBCC0C0C817937F73714B6 /* Milestones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Milestones.swift; sourceTree = "<group>"; };
+		520553ABA4481254D542F167 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		56BBC66EF0749CA279D592A9 /* JalonUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JalonUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C8830A12D1BA4B282795D26 /* Editors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Editors.swift; sourceTree = "<group>"; };
+		63B400411E3DBEF98036ED3F /* TrackerInsights.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerInsights.swift; sourceTree = "<group>"; };
+		6B80BA013C8B023F76C9965E /* TrackerDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerDetail.swift; sourceTree = "<group>"; };
+		706FE2FC432C066319BD2EB1 /* JalonTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = JalonTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		76F76A0D9806306F5B2A9D80 /* CatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogTests.swift; sourceTree = "<group>"; };
+		78AAA36F0C996327D5577930 /* TrackerInsightsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackerInsightsTests.swift; sourceTree = "<group>"; };
+		A63F4780AFCF5EB14B51F9D1 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		B0266D3237510B8479140CDD /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		B58C4B10E1FE15A5981B505E /* WidgetSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshot.swift; sourceTree = "<group>"; };
+		B5B7E1F34A864BF842A11A07 /* JalonDevice.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = JalonDevice.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7D1C7B4CFEF9B2D4515403F /* JalonWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = JalonWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC359A27CB2FC3E738862B9F /* catalog.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = catalog.json; sourceTree = "<group>"; };
+		C016BE7C5E246E0BC732085D /* AppIconSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconSettings.swift; sourceTree = "<group>"; };
+		C835F5277EE2C09698227E96 /* JalonWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JalonWidget.swift; sourceTree = "<group>"; };
+		CAB133C9BC3BE98F38A161D5 /* LocalRemindersTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalRemindersTests.swift; sourceTree = "<group>"; };
+		CE7A969D2A8CED50C81A7371 /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		D9DEF9204B5AD953B42F8C07 /* TrackingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingTests.swift; sourceTree = "<group>"; };
+		DBE58840CD376AD079AE669B /* Settings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Settings.swift; sourceTree = "<group>"; };
+		E979427A4D6B49759C7115D1 /* Tracking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tracking.swift; sourceTree = "<group>"; };
+		ED39ED60AD8F178CD1371A47 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		EDB37EAC454F8A32150CA8A6 /* JalonApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JalonApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1DFC2318C82E8444973A1480 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				414E4B0DB2A3F1D655BE22EF /* JournalFlowTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		33CB65A05A863FA8AA2F6944 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				C835F5277EE2C09698227E96 /* JalonWidget.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		3548A60271278DA79289ED80 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				48B891F57C8A8C0E472DA1AD /* Assets.xcassets */,
+				BC359A27CB2FC3E738862B9F /* catalog.json */,
+				A63F4780AFCF5EB14B51F9D1 /* InfoPlist.xcstrings */,
+				520553ABA4481254D542F167 /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		36AA8B9A2040A0499D4528ED /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				76F76A0D9806306F5B2A9D80 /* CatalogTests.swift */,
+				CAB133C9BC3BE98F38A161D5 /* LocalRemindersTests.swift */,
+				78AAA36F0C996327D5577930 /* TrackerInsightsTests.swift */,
+				D9DEF9204B5AD953B42F8C07 /* TrackingTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		532983A15BC9DCEE4FC2C86E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2763D885427F6F41EE186669 /* Jalon.app */,
+				B5B7E1F34A864BF842A11A07 /* JalonDevice.app */,
+				706FE2FC432C066319BD2EB1 /* JalonTests.xctest */,
+				56BBC66EF0749CA279D592A9 /* JalonUITests.xctest */,
+				B7D1C7B4CFEF9B2D4515403F /* JalonWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5D0D005A0083D244C861E52E = {
+			isa = PBXGroup;
+			children = (
+				DD7F479E3DAB233556FF1C88 /* App */,
+				6BF882B7963CE5B115B5C6F7 /* Config */,
+				92725B1BA00CBA51A145FBAE /* Core */,
+				3548A60271278DA79289ED80 /* Resources */,
+				89EDA7368B7C9EB7F17337C1 /* Shared */,
+				36AA8B9A2040A0499D4528ED /* Tests */,
+				1DFC2318C82E8444973A1480 /* UITests */,
+				33CB65A05A863FA8AA2F6944 /* Widgets */,
+				532983A15BC9DCEE4FC2C86E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6BF882B7963CE5B115B5C6F7 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				B0266D3237510B8479140CDD /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		89EDA7368B7C9EB7F17337C1 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B58C4B10E1FE15A5981B505E /* WidgetSnapshot.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		92725B1BA00CBA51A145FBAE /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				47908C19EC2F3E696912088C /* JournalStore.swift */,
+				350603A078C51E577E52FE34 /* LocalReminders.swift */,
+				63B400411E3DBEF98036ED3F /* TrackerInsights.swift */,
+				E979427A4D6B49759C7115D1 /* Tracking.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		DD7F479E3DAB233556FF1C88 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C016BE7C5E246E0BC732085D /* AppIconSettings.swift */,
+				269276F7FD28C26CC9931B35 /* CalendarOverview.swift */,
+				CE7A969D2A8CED50C81A7371 /* Dashboard.swift */,
+				ED39ED60AD8F178CD1371A47 /* Design.swift */,
+				5C8830A12D1BA4B282795D26 /* Editors.swift */,
+				EDB37EAC454F8A32150CA8A6 /* JalonApp.swift */,
+				4DBBCC0C0C817937F73714B6 /* Milestones.swift */,
+				29823C23505EB06F7AB2BF6C /* ReminderSettings.swift */,
+				DBE58840CD376AD079AE669B /* Settings.swift */,
+				6B80BA013C8B023F76C9965E /* TrackerDetail.swift */,
+				27E0227367000E2C23A70B5F /* TrackerHistory.swift */,
+				3703C07994F7E4B2186AAA23 /* TrackerStats.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		090761A23EF491F775CF41B3 /* JalonDevice */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0F66D1F6CB44FF913F4C3D11 /* Build configuration list for PBXNativeTarget "JalonDevice" */;
+			buildPhases = (
+				340ACC325B498CE519696EAC /* Sources */,
+				6C5A5AE6EA9E9C5A89558334 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JalonDevice;
+			packageProductDependencies = (
+			);
+			productName = JalonDevice;
+			productReference = B5B7E1F34A864BF842A11A07 /* JalonDevice.app */;
+			productType = "com.apple.product-type.application";
+		};
+		254CDD28DCE1D7BDE98DE054 /* Jalon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 19FAB7101DA42FF15C4B3788 /* Build configuration list for PBXNativeTarget "Jalon" */;
+			buildPhases = (
+				FE1711CE80C959EE5A8ADC35 /* Sources */,
+				85DA32F21368F2FA31400968 /* Resources */,
+				8C69693B101112C8E31A11D5 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A523DAD1005A743DA479FCFF /* PBXTargetDependency */,
+			);
+			name = Jalon;
+			packageProductDependencies = (
+			);
+			productName = Jalon;
+			productReference = 2763D885427F6F41EE186669 /* Jalon.app */;
+			productType = "com.apple.product-type.application";
+		};
+		32914B8FB09F631C2DB9D0E4 /* JalonWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 76A7AB9F3268F3AFD4697A74 /* Build configuration list for PBXNativeTarget "JalonWidgets" */;
+			buildPhases = (
+				05B0AA86AB3C6349E397AA3F /* Sources */,
+				5A6A9F43A24DF2DAD37A6D4E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JalonWidgets;
+			packageProductDependencies = (
+			);
+			productName = JalonWidgets;
+			productReference = B7D1C7B4CFEF9B2D4515403F /* JalonWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		70FD722079AEDC7808D6ADE8 /* JalonTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 75D8D57213A7B66759EB2579 /* Build configuration list for PBXNativeTarget "JalonTests" */;
+			buildPhases = (
+				0267CA658F0FB6E5BBB736A9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7B22E3EA43BF2B0D9828BAA2 /* PBXTargetDependency */,
+			);
+			name = JalonTests;
+			packageProductDependencies = (
+			);
+			productName = JalonTests;
+			productReference = 706FE2FC432C066319BD2EB1 /* JalonTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A3B73654AC9900B308B739A7 /* JalonUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C791336742BCF49371C016EB /* Build configuration list for PBXNativeTarget "JalonUITests" */;
+			buildPhases = (
+				1128DDADE7751EDF6292609B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AEC4A6530C57F4C7244B85FA /* PBXTargetDependency */,
+			);
+			name = JalonUITests;
+			packageProductDependencies = (
+			);
+			productName = JalonUITests;
+			productReference = 56BBC66EF0749CA279D592A9 /* JalonUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8CD68FD084426DE0B083CF02 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					090761A23EF491F775CF41B3 = {
+						ProvisioningStyle = Automatic;
+					};
+					254CDD28DCE1D7BDE98DE054 = {
+						ProvisioningStyle = Automatic;
+					};
+					32914B8FB09F631C2DB9D0E4 = {
+						ProvisioningStyle = Automatic;
+					};
+					70FD722079AEDC7808D6ADE8 = {
+						ProvisioningStyle = Automatic;
+					};
+					A3B73654AC9900B308B739A7 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = 254CDD28DCE1D7BDE98DE054;
+					};
+				};
+			};
+			buildConfigurationList = 5160E141495D5A1333226132 /* Build configuration list for PBXProject "Jalon" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+				es,
+				fr,
+				it,
+				nl,
+				"pt-BR",
+			);
+			mainGroup = 5D0D005A0083D244C861E52E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 532983A15BC9DCEE4FC2C86E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				254CDD28DCE1D7BDE98DE054 /* Jalon */,
+				090761A23EF491F775CF41B3 /* JalonDevice */,
+				70FD722079AEDC7808D6ADE8 /* JalonTests */,
+				A3B73654AC9900B308B739A7 /* JalonUITests */,
+				32914B8FB09F631C2DB9D0E4 /* JalonWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5A6A9F43A24DF2DAD37A6D4E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F07425A508E2249D79118E4D /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6C5A5AE6EA9E9C5A89558334 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4FFA4591170D8D270E69EE0 /* Assets.xcassets in Resources */,
+				8C45B35B9F48A36CDFA013C4 /* InfoPlist.xcstrings in Resources */,
+				CADBD9C18E5A92B33FB3C657 /* Localizable.xcstrings in Resources */,
+				1488BCF36DE0F3A99B6F7068 /* catalog.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85DA32F21368F2FA31400968 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66397356B6617E09B1E582A1 /* Assets.xcassets in Resources */,
+				336A884DC419C16CADD96F22 /* InfoPlist.xcstrings in Resources */,
+				ED07A671253E157E0451637C /* Localizable.xcstrings in Resources */,
+				5FE1880F13B4C17100478EE2 /* catalog.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0267CA658F0FB6E5BBB736A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B99116B19CCFE65515D2E00 /* CatalogTests.swift in Sources */,
+				44C94935249598D4FF3123F3 /* LocalRemindersTests.swift in Sources */,
+				2ABEC7171A1502E218431710 /* TrackerInsightsTests.swift in Sources */,
+				C7EC5E36E836C98BDC6C9CFD /* TrackingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		05B0AA86AB3C6349E397AA3F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				954478D371B69DD62785BC31 /* JalonWidget.swift in Sources */,
+				423A7F8DED7150BE442A2080 /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1128DDADE7751EDF6292609B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E9558148B9AFFA79E7997489 /* JournalFlowTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		340ACC325B498CE519696EAC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				58B23055DB99D00EE63B1A56 /* AppIconSettings.swift in Sources */,
+				30357AC58949D0F80309C7DB /* CalendarOverview.swift in Sources */,
+				8408C98ABA585B9F153B7624 /* Dashboard.swift in Sources */,
+				1D94170697122F7C6CAB0E2B /* Design.swift in Sources */,
+				BE595FBE0439005C62E2864B /* Editors.swift in Sources */,
+				6D77330939A7E06F3586B484 /* JalonApp.swift in Sources */,
+				0D19FBE114F5CC2D3F3913F0 /* JournalStore.swift in Sources */,
+				EDD1777A34F14204A9E7CBB9 /* LocalReminders.swift in Sources */,
+				22773A58F052206BF50D1FE1 /* Milestones.swift in Sources */,
+				0865577ED556AA63A9E7930C /* ReminderSettings.swift in Sources */,
+				BA6D18CBF7FEA691702532A1 /* Settings.swift in Sources */,
+				D4FFD745A8C25911AA3F147A /* TrackerDetail.swift in Sources */,
+				B91C58EBF347CAEC2BE5F66E /* TrackerHistory.swift in Sources */,
+				86C77F0F06302A65E5AC6771 /* TrackerInsights.swift in Sources */,
+				FA0F64ED0CABF080AEACFE48 /* TrackerStats.swift in Sources */,
+				941A9D363388C28927F98426 /* Tracking.swift in Sources */,
+				204FB9391C30902C6F2282C5 /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE1711CE80C959EE5A8ADC35 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D234CC939633A23C4AB56AC4 /* AppIconSettings.swift in Sources */,
+				B78C1A50059BAE0CDE2F7453 /* CalendarOverview.swift in Sources */,
+				E1EB732C88120093643A8071 /* Dashboard.swift in Sources */,
+				B060D46307A8999DCB89B2F9 /* Design.swift in Sources */,
+				16BBB3BE9213702B11A4FD90 /* Editors.swift in Sources */,
+				12A7B5668B0C4317C50CE0DD /* JalonApp.swift in Sources */,
+				6A9EA214C6778815796552EE /* JournalStore.swift in Sources */,
+				7B00C8E52131867C1262C4AC /* LocalReminders.swift in Sources */,
+				3E8EB2152CB491D43B02D5EF /* Milestones.swift in Sources */,
+				38C05DE7F41D9FBC1C40894C /* ReminderSettings.swift in Sources */,
+				3AFEB8D1EF1E74FFC7A8D8DC /* Settings.swift in Sources */,
+				7CBFB652FB8B1721C2AA7276 /* TrackerDetail.swift in Sources */,
+				24257C09EE721DE9029FA0EB /* TrackerHistory.swift in Sources */,
+				2B9AE26D31AA89A8DF2AE541 /* TrackerInsights.swift in Sources */,
+				CF157878FEC2C8292072DF32 /* TrackerStats.swift in Sources */,
+				A70E6B938FE983E1063509CA /* Tracking.swift in Sources */,
+				59FE4820EBBA2AEEF4B60BAC /* WidgetSnapshot.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7B22E3EA43BF2B0D9828BAA2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 254CDD28DCE1D7BDE98DE054 /* Jalon */;
+			targetProxy = 19C759DE4E0D5DD03FB81161 /* PBXContainerItemProxy */;
+		};
+		A523DAD1005A743DA479FCFF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 32914B8FB09F631C2DB9D0E4 /* JalonWidgets */;
+			targetProxy = A56F05BDDB46B0F01520A98B /* PBXContainerItemProxy */;
+		};
+		AEC4A6530C57F4C7244B85FA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 254CDD28DCE1D7BDE98DE054 /* Jalon */;
+			targetProxy = 246921A286A45AF3404DB5D9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		10FDAF6AA0B7124D97B846EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jalon.app/Jalon";
+			};
+			name = Debug;
+		};
+		13AA0DAF2BC6BDC2DE8CECF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconPaper AppIconGraphite";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/LocalGroup.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JALON_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) JALON_WIDGETS";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		1B77B0B56AF07291856F1785 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/LocalGroup.entitlements;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JALON_BUNDLE_ID).widgets";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		2919A34D5CD5A3DF7DB2612F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0266D3237510B8479140CDD /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.6.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		585ED70366D2AA6D0FD5D5DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconPaper AppIconGraphite";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JALON_BUNDLE_ID)";
+				PRODUCT_NAME = Jalon;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6DFCAEB026E7050DBC70A063 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/LocalGroup.entitlements;
+				INFOPLIST_FILE = "Config/Widget-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JALON_BUNDLE_ID).widgets";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		99A2759C805D6299BB5623D9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jalon.app/Jalon";
+			};
+			name = Release;
+		};
+		9D8F5646D3FF64395BCE012D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Jalon;
+			};
+			name = Debug;
+		};
+		AF5A7A5BB293412A9E931E05 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconPaper AppIconGraphite";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/LocalGroup.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JALON_BUNDLE_ID)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) JALON_WIDGETS";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E3A349F1A71DDCD44FAE3839 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Jalon;
+			};
+			name = Release;
+		};
+		EDB1390DA28F794A830653A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconPaper AppIconGraphite";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JALON_BUNDLE_ID)";
+				PRODUCT_NAME = Jalon;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FBA22A61BC9E92DD58D536C4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B0266D3237510B8479140CDD /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 8;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 0.6.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F66D1F6CB44FF913F4C3D11 /* Build configuration list for PBXNativeTarget "JalonDevice" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				585ED70366D2AA6D0FD5D5DD /* Debug */,
+				EDB1390DA28F794A830653A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		19FAB7101DA42FF15C4B3788 /* Build configuration list for PBXNativeTarget "Jalon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF5A7A5BB293412A9E931E05 /* Debug */,
+				13AA0DAF2BC6BDC2DE8CECF2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5160E141495D5A1333226132 /* Build configuration list for PBXProject "Jalon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2919A34D5CD5A3DF7DB2612F /* Debug */,
+				FBA22A61BC9E92DD58D536C4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		75D8D57213A7B66759EB2579 /* Build configuration list for PBXNativeTarget "JalonTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				10FDAF6AA0B7124D97B846EF /* Debug */,
+				99A2759C805D6299BB5623D9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		76A7AB9F3268F3AFD4697A74 /* Build configuration list for PBXNativeTarget "JalonWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DFCAEB026E7050DBC70A063 /* Debug */,
+				1B77B0B56AF07291856F1785 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C791336742BCF49371C016EB /* Build configuration list for PBXNativeTarget "JalonUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D8F5646D3FF64395BCE012D /* Debug */,
+				E3A349F1A71DDCD44FAE3839 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8CD68FD084426DE0B083CF02 /* Project object */;
+}

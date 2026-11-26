@@ -1,0 +1,4 @@
+JALON_BUNDLE_ID = org.jalonapp.jalon
+JALON_APP_GROUP = group.$(JALON_BUNDLE_ID)
+
+#include? "Local.xcconfig"
